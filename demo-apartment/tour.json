@@ -1,0 +1,117 @@
+{
+ "title": "Demo Apartment",
+ "accent": "#218cff",
+ "autorotate": false,
+ "vr": true,
+ "logo": null,
+ "nodes": [
+  {
+   "id": "living-room",
+   "panorama": "panos/living-room.jpg",
+   "thumbnail": "thumbs/living-room.jpg",
+   "name": "Living Room",
+   "caption": "Living Room",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "dining",
+     "position": {
+      "yaw": 0.0,
+      "pitch": -0.35
+     }
+    },
+    {
+     "nodeId": "kitchen",
+     "position": {
+      "yaw": 0.8,
+      "pitch": -0.35
+     }
+    },
+    {
+     "nodeId": "bedroom",
+     "position": {
+      "yaw": 1.6,
+      "pitch": -0.35
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": 0.0,
+    "startPitch": 0.0,
+    "north": 0.0
+   }
+  },
+  {
+   "id": "bedroom",
+   "panorama": "panos/bedroom.jpg",
+   "thumbnail": "thumbs/bedroom.jpg",
+   "name": "Bedroom",
+   "caption": "Bedroom",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "living-room",
+     "position": {
+      "yaw": 0.0,
+      "pitch": -0.35
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": 0.0,
+    "startPitch": 0.0,
+    "north": 0.0
+   }
+  },
+  {
+   "id": "dining",
+   "panorama": "panos/dining.jpg",
+   "thumbnail": "thumbs/dining.jpg",
+   "name": "Dining",
+   "caption": "Dining",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "living-room",
+     "position": {
+      "yaw": 0.0,
+      "pitch": -0.35
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": 0.0,
+    "startPitch": 0.0,
+    "north": 0.0
+   }
+  },
+  {
+   "id": "kitchen",
+   "panorama": "panos/kitchen.jpg",
+   "thumbnail": "thumbs/kitchen.jpg",
+   "name": "Kitchen",
+   "caption": "Kitchen",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "living-room",
+     "position": {
+      "yaw": 0.0,
+      "pitch": -0.35
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": 0.0,
+    "startPitch": 0.0,
+    "north": 0.0
+   }
+  }
+ ],
+ "map": null,
+ "uid": "demo-apartment-test"
+}
