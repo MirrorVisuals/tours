@@ -1,0 +1,87 @@
+{
+ "title": "Virtual Tour2",
+ "accent": "#218cff",
+ "autorotate": false,
+ "vr": true,
+ "logo": null,
+ "nodes": [
+  {
+   "id": "360_cam1",
+   "panorama": "panos/360_cam1.jpg",
+   "thumbnail": "thumbs/360_cam1.jpg",
+   "name": "360_Cam1",
+   "caption": "360_Cam1",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "360_cam2",
+     "position": {
+      "yaw": 1.9993,
+      "pitch": 0.0183
+     }
+    },
+    {
+     "nodeId": "360_cam3",
+     "position": {
+      "yaw": -2.02291,
+      "pitch": 0.02509
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": 0.0,
+    "startPitch": 0.0,
+    "north": 0.0
+   }
+  },
+  {
+   "id": "360_cam2",
+   "panorama": "panos/360_cam2.jpg",
+   "thumbnail": "thumbs/360_cam2.jpg",
+   "name": "360_Cam2",
+   "caption": "360_Cam2",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "360_cam1",
+     "position": {
+      "yaw": -1.36433,
+      "pitch": -0.12498
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": -1.36878,
+    "startPitch": 0.05232,
+    "north": 0.0
+   }
+  },
+  {
+   "id": "360_cam3",
+   "panorama": "panos/360_cam3.jpg",
+   "thumbnail": "thumbs/360_cam3.jpg",
+   "name": "360_Cam3",
+   "caption": "360_Cam3",
+   "description": null,
+   "links": [
+    {
+     "nodeId": "360_cam1",
+     "position": {
+      "yaw": 2.89004,
+      "pitch": -0.1379
+     }
+    }
+   ],
+   "markers": [],
+   "data": {
+    "startYaw": 2.85802,
+    "startPitch": 0.05843,
+    "north": 0.0
+   }
+  }
+ ],
+ "map": null,
+ "uid": "2bf7867aa88f4bf3ade4d925b2ffad3b"
+}
